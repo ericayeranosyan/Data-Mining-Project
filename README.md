@@ -1,6 +1,6 @@
-Customer Segmentation & Behavioral Analytics – ABCDEats
+# Customer Segmentation & Behavioral Analytics – ABCDEats
 
-Project Overview
+## Project Overview
 
 This project focuses on customer segmentation for ABCDEats, a food delivery platform, using Data Mining and Unsupervised Machine Learning techniques.
 
@@ -14,7 +14,7 @@ Preference Segmentation: Identifying customer groups based on cuisine preference
 
 By combining both perspectives, we developed a comprehensive customer segmentation strategy, translating data-driven findings into targeted marketing recommendations.
 
-Project Objectives
+## Project Objectives
 
 Identify meaningful customer segments based on purchasing behavior and preferences.
 
