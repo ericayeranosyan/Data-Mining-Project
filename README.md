@@ -78,61 +78,13 @@ RFM Analysis to classify customers based on Recency, Frequency, and Monetary Val
 
 ## 5. Clustering & Segmentation
 
-Algorithm
-
-Approach
-
-K-Means
-
-Centroid-based clustering
-
-Hierarchical Clustering
-
-Agglomerative clustering
-
-Self-Organizing Maps (SOM)
-
-Neural network-based dimensional mapping and clustering
-
-DBSCAN
-
-Density-based clustering
-
-Mean-Shift
-
-Density-based clustering
-
-Gaussian Mixture Models (GMM)
-
-Probabilistic clustering
-
-Algorithm
-
-Approach
-
-K-Means
-
-Centroid-based clustering
-
-Hierarchical Clustering
-
-Agglomerative clustering
-
-Self-Organizing Maps (SOM)
-
-Neural network-based dimensional mapping and clustering
-
-DBSCAN
-
-Density-based clustering
-
-Mean-Shift
-
-Density-based clustering
-
-Gaussian Mixture Models (GMM)
-
-Probabilistic clustering
+Several clustering algorithms were explored and compared, including:
+- K-Means: Centroid-based clustering.
+- Hierarchical Clustering: Agglomerative clustering.
+- Self-Organizing Maps (SOM): Neural network-based dimensional mapping and clustering.
+- DBSCAN: Density-based clustering.
+- Mean-Shift: Density-based clustering.
+- Gaussian Mixture Models (GMM): Probabilistic clustering.
 
 Models were assessed using R-squared, cluster distribution, separation, and interpretability.
 
@@ -140,11 +92,10 @@ The final approach selected SOMs for both behavioral and preference segmentation
 
 ## Key Results & Customer Segments
 Balanced Explorers: 
-
-Active customers with diverse food preferences and consistent engagement.
-Top-Tier Customers: Most valuable and loyal customers, with high spending and frequent purchases.
-Guilty Pleasure Customers: Occasional users, often one-time buyers, with a preference for snacks, sweets, and beverages.
-Chill Asian Vibes: Less frequent customers with a strong preference for Asian cuisine.
+- Active customers with diverse food preferences and consistent engagement.
+- Top-Tier Customers: Most valuable and loyal customers, with high spending and frequent purchases.
+- Guilty Pleasure Customers: Occasional users, often one-time buyers, with a preference for snacks, sweets, and beverages.
+- Chill Asian Vibes: Less frequent customers with a strong preference for Asian cuisine.
 
 ## Business & Marketing Insights
 
